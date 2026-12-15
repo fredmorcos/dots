@@ -69,7 +69,7 @@
  (modify-all-frames-parameters
   '((background-color . "Gray94")
     (fullscreen . maximized)
-    (font . "Monospace-13")))
+    (font . "Monospace-15")))
 
  (after 'menu-bar (setopt menu-bar-mode nil))
  (after 'tool-bar (setopt tool-bar-mode nil))
