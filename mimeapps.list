@@ -165,6 +165,7 @@ video/x-theora+ogg=mpv.desktop;
 x-scheme-handler/http=firefox.desktop;
 x-scheme-handler/https=firefox.desktop;
 x-scheme-handler/mailto=org.mozilla.Thunderbird.desktop;emacs-mail.desktop;firefox.desktop;
+application/pgp-encrypted=emacs.desktop;
 
 [Default Applications]
 application/epub+zip=org.gnome.Papers.desktop
