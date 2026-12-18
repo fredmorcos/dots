@@ -156,13 +156,6 @@ iwd
 lact
 lesspipe
 lhasa
-lib32-harfbuzz
-lib32-libavtp
-lib32-libpulse
-lib32-libsamplerate
-lib32-pipewire-v4l2
-lib32-speexdsp
-lib32-vulkan-mesa-layers
 libblockdev-dm
 libblockdev-lvm
 libdvdcss
@@ -186,6 +179,8 @@ lldb
 logrotate
 loupe
 lrzip
+lsb-release
+lsof
 ltrace
 lzip
 lzop
@@ -232,6 +227,7 @@ picard
 pigz
 pipewire-alsa
 pipewire-libcamera
+pipewire-v4l2
 pipewire-zeroconf
 pixz
 pkgfile
@@ -328,7 +324,6 @@ snapshot
 soundconverter
 sox
 starship
-steam
 strace
 switcheroo
 syncthing
@@ -357,6 +352,9 @@ valgrind
 video-trimmer
 vorbis-tools
 vulkan-extra-layers
+vulkan-intel
+vulkan-mesa-layers
+vulkan-radeon
 wayland-utils
 webp-pixbuf-loader
 whois
