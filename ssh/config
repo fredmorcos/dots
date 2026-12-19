@@ -1,26 +1,33 @@
-Host icha-archlinux
-  User fred
-  HostName localhost
-  Port 2222
-  IdentityFile ~/.ssh/id_rsa
-  Compression no
+# Host icha-archlinux
+#   User fred
+#   HostName localhost
+#   Port 2222
+#   IdentityFile ~/.ssh/id_rsa_old
+#   Compression no
 
 Host dc-ubuntu24
   User fred
   HostName localhost
   Port 2222
-  IdentityFile ~/.ssh/id_rsa
+  IdentityFile ~/.ssh/id_ecdsa
   Compression no
 
-Host gitlab-dovecot
-  User fred.morcos
-  HostName git.dovecot.net
-  IdentityFile ~/.ssh/id_ed25519.pub
+# Host gitlab-dovecot
+#   User fred.morcos
+#   HostName git.dovecot.net
+#   IdentityFile ~/.ssh/id_ed25519_ox_old.pub
 
 Host gitlab-ox
   User git
   HostName gitlab.com
-  IdentityFile ~/.ssh/id_ed25519.pub
+  IdentityFile ~/.ssh/id_ecdsa_ox
 
-Host rpi
-  User root
+# Host axon
+#   IdentityFile ~/.ssh/id_ed25519
+
+# Host neuron
+#   IdentityFile ~/.ssh/id_ed25519
+
+# Host rpi
+#   User root
+#   IdentityFile ~/.ssh/id_ed25519
