@@ -186,7 +186,9 @@ cmerge shell/inputrc                   ~/.config/readline/inputrc
 cmerge shell/foot.ini                  ~/.config/foot/foot.ini
 cmerge shell/starship.rs               ~/.config/starship.toml
 
-cmerge nvim/init.vim                   ~/.config/nvim/init.vim
+cmerge tools/nvim-init.vim             ~/.config/nvim/init.vim
+cmerge tools/htoprc                    ~/.config/htop/htoprc
+cmerge tools/yt-dlp.conf               ~/.config/yt-dlp/config
 
 cmerge gdb/gdbearlyinit                ~/.config/gdb/gdbearlyinit
 cmerge gdb/gdbinit                     ~/.config/gdb/gdbinit
@@ -198,9 +200,6 @@ cmerge dict/en.dic                     ~/.config/enchant/en.dic
 
 cmerge emacs/early-init.el             ~/.config/emacs/early-init.el
 cmerge emacs/init.el                   ~/.config/emacs/init.el
-
-cmerge htoprc                          ~/.config/htop/htoprc
-cmerge yt-dlp.conf                     ~/.config/yt-dlp/config
 
 cmerge mpv/input.conf                  ~/.config/mpv/input.conf
 cmerge mpv/mpv.conf                    ~/.config/mpv/mpv.conf
