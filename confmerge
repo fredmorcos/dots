@@ -161,13 +161,13 @@ done
 
 # Figure out the default Firefox profile
 FIREFOX_PROFILE=$(
-  awk '/\[/{prefix=$0; next} $1{print prefix $0}' ~/.mozilla/firefox/profiles.ini |
+  awk '/\[/{prefix=$0; next} $1{print prefix $0}' ~/.config/mozilla/firefox/profiles.ini |
     grep -i "\\[Profile0\\]Path=" | cut -d = -f 2
                )
 
 printf 'Default Firefox Profile = %s\n' "$FIREFOX_PROFILE"
 
-cmerge firefox/user.js                 ~/.mozilla/firefox/"$FIREFOX_PROFILE"/user.js
+cmerge firefox/user.js                 ~/.config/mozilla/firefox/"$FIREFOX_PROFILE"/user.js
 
 cmerge gnome/bookmarks                 ~/.config/gtk-3.0/bookmarks
 
