@@ -22,12 +22,6 @@ Host gitlab-ox
   HostName gitlab.com
   IdentityFile ~/.ssh/id_ecdsa_ox
 
-# Host axon
-#   IdentityFile ~/.ssh/id_ed25519
-
-# Host neuron
-#   IdentityFile ~/.ssh/id_ed25519
-
-# Host rpi
-#   User root
-#   IdentityFile ~/.ssh/id_ed25519
+Host rpi
+  User root
+# IdentityFile ~/.ssh/id_ed25519
