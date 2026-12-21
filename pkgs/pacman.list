@@ -1,9 +1,12 @@
 7zip
+acpid
 actionlint
 alsa-firmware
 amd-ucode
 android-tools
 android-udev
+argyllcms
+arj
 aspell-de
 aspell-en
 aspell-fr
@@ -74,6 +77,7 @@ cargo-watch
 cargo-wizard
 cbindgen
 ccache
+cdrtools
 clinfo
 codespell
 compsize
@@ -92,8 +96,6 @@ ed
 efibootmgr
 efitools
 emacs-wayland
-epiphany
-evolution-data-server
 exfatprogs
 eza
 fd
@@ -105,7 +107,6 @@ flatpak-xdg-utils
 flatseal
 foot
 foot-terminfo
-fooyin
 fprintd
 freecad
 fwupd
@@ -113,6 +114,7 @@ fzf
 gamemode
 gcovr
 gdm
+geoip-database-extra
 gimp
 git-delta
 gnome-calculator
@@ -153,6 +155,7 @@ iotop
 ipp-usb
 ispell
 iwd
+jxrlib
 lact
 lesspipe
 lhasa
@@ -166,6 +169,7 @@ libopenraw
 libreoffice-fresh-ar
 libreoffice-fresh-de
 libreoffice-fresh-fr
+libspectre
 libultrahdr
 libva-utils
 libvdpau-va-gl
@@ -202,7 +206,11 @@ ncdu
 neovim
 net-tools
 networkmanager
+noise-suppression-for-voice
+noto-fonts-cjk
 noto-fonts-emoji
+noto-fonts-emoji-3d
+noto-fonts-extra
 nss-mdns
 ntfs-3g
 ntsync-autoload
@@ -212,9 +220,12 @@ obfuscate
 obs-studio
 obsidian
 openbsd-netcat
+opencamlib
 opencl-mesa
+openscad
 openslide
 opensnitch
+ospray
 otf-commit-mono-nerd
 paccat
 pacman-contrib
@@ -225,8 +236,6 @@ paru
 pdfarranger
 picard
 pigz
-pipewire-alsa
-pipewire-libcamera
 pipewire-v4l2
 pipewire-zeroconf
 pixz
@@ -265,6 +274,7 @@ python-langdetect
 python-linkify-it-py
 python-lz4
 python-mpd2
+python-mpi4py
 python-netifaces2
 python-objgraph
 python-olefile
@@ -285,9 +295,7 @@ python-pyphen
 python-pypng
 python-pyserial
 python-pystache
-python-pyudev
 python-pyxattr
-python-qt-material
 python-rcssmin
 python-requests-oauthlib
 python-rjsmin
@@ -309,6 +317,7 @@ read-edid
 realtime-privileges
 reflector
 ripgrep-all
+rocm-language-runtime
 rust-analyzer
 rust-bindgen
 sane-airscan
@@ -325,6 +334,7 @@ soundconverter
 sox
 starship
 strace
+swh-plugins
 switcheroo
 syncthing
 system-config-printer
@@ -341,6 +351,7 @@ transmission-qt
 trash-cli
 tree
 ttf-atkinson-hyperlegible
+ttf-material-symbols-variable
 ttf-nerd-fonts-symbols-mono
 udisks2-btrfs
 ugrep
@@ -350,6 +361,7 @@ upx
 usbguard
 valgrind
 video-trimmer
+viskores
 vorbis-tools
 vulkan-extra-layers
 vulkan-intel
