@@ -219,8 +219,6 @@ cmerge irc/theme.toml                  ~/.config/halloy/themes/Latte.toml
 
 cmerge opensnitchd/network_aliases.json /etc/opensnitchd/network_aliases.json
 
-cmerge polkit-mount.rules              /etc/polkit-1/rules.d/99-mount.rules
-
 cmerge archlinux/makepkg.conf          /etc/makepkg.conf
 cmerge archlinux/makepkg-rust.conf     /etc/makepkg.conf.d/rust.conf
 cmerge archlinux/mkinitcpio.conf       /etc/mkinitcpio.conf
@@ -228,18 +226,17 @@ cmerge archlinux/pacman.conf           /etc/pacman.conf
 cmerge archlinux/paru.conf             /etc/paru.conf
 cmerge archlinux/reflector.conf        /etc/xdg/reflector/reflector.conf
 
-cmerge net/hostname                    /etc/hostname
-cmerge net/hosts                       /etc/hosts
-
-cmerge sysctl/locale.conf              /etc/locale.conf
-cmerge sysctl/sysctl.conf              /etc/sysctl.d/sysctl.conf
-cmerge sysctl/modprobe.conf            /etc/modprobe.d/modprobe.conf
+cmerge sys/hostname                    /etc/hostname
+cmerge sys/hosts                       /etc/hosts
+cmerge sys/locale.conf                 /etc/locale.conf
+cmerge sys/sysctl.conf                 /etc/sysctl.d/sysctl.conf
+cmerge sys/modprobe.conf               /etc/modprobe.d/modprobe.conf
+cmerge sys/polkit-mount.rules          /etc/polkit-1/rules.d/99-mount.rules
 
 cmerge docker/daemon.json              /etc/docker/daemon.json
 cmerge docker/config.json              ~/.config/docker/config.json
 
 SYSD=/etc/systemd
-
 cmerge systemd/system.conf             $SYSD/system.conf
 cmerge systemd/journald.conf           $SYSD/journald.conf
 
