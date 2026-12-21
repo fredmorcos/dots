@@ -169,12 +169,12 @@ printf 'Default Firefox Profile = %s\n' "$FIREFOX_PROFILE"
 
 cmerge firefox/user.js                 ~/.config/mozilla/firefox/"$FIREFOX_PROFILE"/user.js
 
-cmerge gnome/bookmarks                 ~/.config/gtk-3.0/bookmarks
-
-cmerge gnome/nautilus-date/NautilusDate.py ~/.local/share/nautilus-python/extensions/NautilusDate.py
-cmerge gnome/nautilus-date/pyproject.toml  ~/.local/share/nautilus-python/extensions/pyproject.toml
-
-cmerge gnome/gdm-custom.conf           /etc/gdm/custom.conf
+PYNAUTILUS=~/.local/share/nautilus-python/extensions/
+cmerge gnome/gdm-custom.conf               /etc/gdm/custom.conf
+cmerge gnome/bookmarks                     ~/.config/gtk-3.0/bookmarks
+cmerge gnome/nautilus-date/NautilusDate.py $PYNAUTILUS/NautilusDate.py
+cmerge gnome/nautilus-date/pyproject.toml  $PYNAUTILUS/pyproject.toml
+cmerge gnome/mimeapps.list                 ~/.config/mimeapps.list
 
 cmerge syncthing/override.conf         ~/.config/systemd/user/syncthing.service.d/override.conf
 
@@ -211,8 +211,6 @@ cmerge git/config-ox                   ~/.config/git/config-ox
 
 cmerge fonts/fonts.conf                ~/.config/fontconfig/fonts.conf
 cmerge fonts/freetype2.sh              /etc/profile.d/freetype2.sh
-
-cmerge mimeapps.list                   ~/.config/mimeapps.list
 
 cmerge irc/config.toml                 ~/.config/halloy/config.toml
 cmerge irc/theme.toml                  ~/.config/halloy/themes/Latte.toml
