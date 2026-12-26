@@ -96,8 +96,8 @@ accent-color='blue'
 clock-show-weekday=true
 color-scheme='default'
 cursor-blink=false
-cursor-theme='capitaine-cursors'
-cursor-size=32
+cursor-theme='Adwaita'
+cursor-size=24
 document-font-name='Serif 14'
 enable-hot-corners=true
 font-antialiasing='rgba'
@@ -116,6 +116,7 @@ week-start-day='monday'
 [org/gnome/shell]
 enabled-extensions=@as []
 disable-user-extensions=true
+allow-extension-installation=false
 favorite-apps=['org.gnome.Nautilus.desktop', 'org.torproject.torbrowser-launcher.desktop', 'proton.vpn.app.gtk.desktop', 'org.gnome.Calculator.desktop', 'org.gnome.DiskUtility.desktop', 'steam.desktop']
 
 # Window switcher
