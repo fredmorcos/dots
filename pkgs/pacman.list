@@ -158,6 +158,7 @@ jxrlib
 lact
 lesspipe
 lhasa
+lib32-harfbuzz
 libblockdev-dm
 libblockdev-lvm
 libdvdcss
@@ -182,8 +183,6 @@ lldb
 logrotate
 loupe
 lrzip
-lsb-release
-lsof
 ltrace
 lzip
 lzop
@@ -330,6 +329,7 @@ snapshot
 soundconverter
 sox
 starship
+steam
 strace
 swh-plugins
 switcheroo
@@ -361,9 +361,7 @@ video-trimmer
 viskores
 vorbis-tools
 vulkan-extra-layers
-vulkan-intel
 vulkan-mesa-layers
-vulkan-radeon
 wayland-utils
 webp-pixbuf-loader
 whois
