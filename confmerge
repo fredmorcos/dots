@@ -221,11 +221,11 @@ cmerge irc/theme.toml                  ~/.config/halloy/themes/Latte.toml
 
 cmerge opensnitchd/network_aliases.json /etc/opensnitchd/network_aliases.json
 
+cmerge archlinux/paru.conf             ~/.config/paru/paru.conf
 cmerge archlinux/makepkg.conf          /etc/makepkg.conf
 cmerge archlinux/makepkg-rust.conf     /etc/makepkg.conf.d/rust.conf
 cmerge archlinux/mkinitcpio.conf       /etc/mkinitcpio.conf
 cmerge archlinux/pacman.conf           /etc/pacman.conf
-cmerge archlinux/paru.conf             /etc/paru.conf
 cmerge archlinux/reflector.conf        /etc/xdg/reflector/reflector.conf
 
 cmerge sys/hostname                    /etc/hostname
